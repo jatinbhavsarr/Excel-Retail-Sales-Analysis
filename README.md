@@ -164,7 +164,7 @@ advanced charts and an interactive KPI dashboard.
 
 ## 👤 Author
 **Vathada Swaroop Kumar**
-Data Analytics Learner | Ex-TCS | Agileology Platform
+Ex-TCS | Agileology Platform
 
 - LinkedIn: [Swaroop Kumar Vathada](https://www.linkedin.com/in/swaroopkumarvathada)
 
